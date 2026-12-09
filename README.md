@@ -14,4 +14,4 @@ python3 main.py < sample.txt
 
 In grading, the program reads the batch from `/input/<id>.in` and writes one answer line per maze to `/output/<id>.out`. Locally it also accepts `MAKEFUN_INPUT_DIR` / `MAKEFUN_OUTPUT_DIR` overrides, and falls back to stdin/stdout when `/input` holds no `.in` file.
 
-Measured locally (this machine, Python 3.12): the 40-maze practice test (~212,000 cells) in ~47 ms wall including interpreter start, ~17 ms of solver time — about 2.2x faster than a plain one-sided BFS of the same shape. All 3 public examples pass; 480/480 generated mazes (tiny, corridors, dense, open, pockets, serpentine) agree with an independent naive BFS.
+Measured locally (this machine, Python 3.13): the 40-maze practice test (~212,000 cells) in ~41 ms wall including interpreter start, ~22 ms of solver time — about 2.0x faster than a plain one-sided BFS of the same shape (44 ms). All 3 public examples pass; 480/480 generated mazes (tiny, corridors, dense, open, pockets, serpentine) agree with an independent naive BFS.
